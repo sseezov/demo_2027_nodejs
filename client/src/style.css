@@ -1,13 +1,66 @@
 .table {
   display: flex;
   flex-direction: column;
+  gap: 30px;
 }
 
 .tableItem {
   display: flex;
   flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  border: 2px solid #000000;
+  padding: 15px 25px;
+  gap: 25px;
+  background-color: #fff;
 }
 
 .image {
   max-width: 200px;
+  height: auto;
+  object-fit: contain;
+  align-self: center;
+  flex-shrink: 0;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 6px;
+}
+
+.title {
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.meta-category,
+.meta-quantity,
+.meta-composition {
+  color: #000000;
+}
+
+.meta-category,
+.meta-quantity {
+  font-size: 20px;
+}
+
+.meta-category {
+  margin-bottom: 5px;
+}
+
+.meta-composition {
+  font-size: 15px;
+}
+
+.price {
+  font-size: 35px;
+  font-weight: 500;
+  min-width: 80px;
+  text-align: right;
+  align-self: flex-start;
+  margin-top: 25px;
+  padding-right: 50px;
 }
