@@ -16,7 +16,38 @@
 }
 
 .tableItem.low-stock {
-  background-color: #ffcccc;
+    background-color: #fff4df;
+}
+
+.tableItem.out-of-stock {
+    background-color: #ffe5e5;
+}
+
+.tableItem.in-stock {
+    background-color: #eff9ef;
+}
+
+.meta-stock {
+    width: fit-content;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.meta-stock.in-stock {
+    color: #267a35;
+    background-color: #d9f2dc;
+}
+
+.meta-stock.low-stock {
+    color: #a56800;
+    background-color: #ffebbd;
+}
+
+.meta-stock.out-of-stock {
+    color: #b52e2e;
+    background-color: #ffd6d6;
 }
 .image {
   max-width: 200px;
